@@ -2,7 +2,6 @@
   "name": "Casebook",
   "version": "0.1.0",
   "description": "Read-only routes for the Casebook tab: GET /casebook/cases and GET /casebook/view?chatId=. Built from a copy of Roleplay's Cases plugin (the same player view as the Vertep case board) and reads Roleplay's files only through the read grant (host.peer). Writes nothing of Roleplay's; its own data folder keeps the pictures attached to clues (img/, clue-images.json).",
-  "origin": "local",
   "permissions": ["routes", "peer", "fs"],
   "limits": { "executionMs": 20000 }
 }
