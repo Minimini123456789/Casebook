@@ -1,0 +1,24 @@
+{
+  "name": "Casebook",
+  "version": "0.1.0",
+  "kind": "web",
+  "description": "Add-on for Mystery: your case file in a tab of its own. A corkboard with suspect files, clue photos and rumour notes tied with red wool; people files; everyone's whereabouts through the night; gossip; clue pictures shared with Mystery; and a town map. Read only: it reads Mystery's cases after you allow it. Requires the Mystery app.",
+  "author": "Add-on for Mystery, based on Vertep by Project Chrysalis and Molfar Vertep",
+  "reads": [
+    {
+      "app": "mystery",
+      "paths": [
+        "cases/state/*.json",
+        "cases/files/*.json",
+        "world/library/*.json",
+        "world/state/*.json",
+        "chats/*.meta.json",
+        "settings.json",
+        "cases/img/index.json",
+        "cases/img/*.txt"
+      ],
+      "why": "Show your running cases in the Mystery app: the board's view of each case (never the hidden solution), the people of the case's World and the gossip you have heard; also its picture style (Image Generation's prefix and model) for drawing clue pictures. Also the clue pictures Mystery saved from its chats, so both apps show the same picture for every clue. Read only."
+    }
+  ],
+  "engine": "^1.0.0"
+}
