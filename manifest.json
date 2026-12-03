@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "kind": "web",
   "description": "Add-on for Mystery: your case file in a tab of its own. A corkboard with suspect files, clue photos and rumour notes tied with red wool; people files; everyone's whereabouts through the night; gossip; clue pictures shared with Mystery; and a town map. Read only: it reads Mystery's cases after you allow it. Requires the Mystery app.",
-  "author": "Add-on for Mystery, based on Vertep by Project Chrysalis and Molfar Vertep",
+  "author": "coffeebeans",
   "reads": [
     {
       "app": "mystery",
